@@ -1,0 +1,3 @@
+Welcome to the OpenVoiceLinkWindows wiki!
+
+More will be added soon...
